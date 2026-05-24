@@ -1,0 +1,49 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../okio/3.3.0-alpha01/okio-3.3.0-alpha01.module",
+    "group": "org.danbrough.okio",
+    "module": "okio",
+    "version": "3.3.0-alpha01",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidNativeArm32ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-common",
+          "version": {
+            "requires": "1.7.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "okio.klib",
+          "url": "okio-androidnativearm32-3.3.0-alpha01.klib",
+          "size": 347137,
+          "sha512": "32ef3ae590f9fa76fc72fe790e6ef79352985a390ea91a6108d5bb54090bcb607cf3d4522a878fd0d17f97fea8b88e411dc4d69742fe86cf873cdc1172f3f23b",
+          "sha256": "35078c377dc4bcac9e873efc41645f0bb0b3ca0a599bf730056f2fc7f81d6add",
+          "sha1": "ca6dd083a51d9a0f85c4fae526fdeaa89693c31b",
+          "md5": "e6e844d7c6d471833520d82a35396710"
+        }
+      ]
+    }
+  ]
+}

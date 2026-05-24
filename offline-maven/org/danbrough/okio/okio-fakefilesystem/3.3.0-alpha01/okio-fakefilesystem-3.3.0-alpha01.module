@@ -1,0 +1,710 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.danbrough.okio",
+    "module": "okio-fakefilesystem",
+    "version": "3.3.0-alpha01",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.danbrough.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.4.0d"
+          }
+        },
+        {
+          "group": "org.danbrough.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.3.0-alpha01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-common",
+          "version": {
+            "requires": "1.7.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "okio-fakefilesystem-metadata-3.3.0-alpha01-all.jar",
+          "url": "okio-fakefilesystem-3.3.0-alpha01-all.jar",
+          "size": 5367,
+          "sha512": "8e489e50c3a74b077e91cf676774b9c091b4671d5e5fbdb5ab0c25565e133b94fa0134769b748f2ba0e63b45f66794694c90d7e0c987cf15efbd4c0b8d52fa1e",
+          "sha256": "bee93d1bb3da8dde21f751fe2c2b4f20c90cbd05c8d4379839a04b8cbf575b5b",
+          "sha1": "f65dc5ad8200aa74497cbeb17d3e3fa2e171950f",
+          "md5": "23e297165b4db6ecadcd302241fcc3e0"
+        }
+      ]
+    },
+    {
+      "name": "commonMainMetadataElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.danbrough.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.4.0d"
+          }
+        },
+        {
+          "group": "org.danbrough.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.3.0-alpha01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-common",
+          "version": {
+            "requires": "1.7.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "okio-fakefilesystem-3.3.0-alpha01.jar",
+          "url": "okio-fakefilesystem-3.3.0-alpha01.jar",
+          "size": 3176,
+          "sha512": "8d4a14ab56fd054716b41a5052af6ab96fac87c2d970bcd67e051298539dd1843afa3d8608fbc62f4a69cc4a4244bbf9a59537173b290195ccac9eabf9596347",
+          "sha256": "204e98cd7ac67f45c7b7efc73c1797d99feb924d9c7c806bd6bc27c8952a5f61",
+          "sha1": "81144710dc6c0ceaa9c304efc0a6c52f20b9a5ed",
+          "md5": "131ea692f97fdda30241f286d7c6018a"
+        }
+      ]
+    },
+    {
+      "name": "androidNativeArm32ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-androidnativearm32/3.3.0-alpha01/okio-fakefilesystem-androidnativearm32-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-androidnativearm32",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "androidNativeArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-androidnativearm64/3.3.0-alpha01/okio-fakefilesystem-androidnativearm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-androidnativearm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "androidNativeX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-androidnativex64/3.3.0-alpha01/okio-fakefilesystem-androidnativex64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-androidnativex64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "androidNativeX86ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_x86",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-androidnativex86/3.3.0-alpha01/okio-fakefilesystem-androidnativex86-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-androidnativex86",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-iosarm64/3.3.0-alpha01/okio-fakefilesystem-iosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-iosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-iosarm64/3.3.0-alpha01/okio-fakefilesystem-iosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-iosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-iossimulatorarm64/3.3.0-alpha01/okio-fakefilesystem-iossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-iossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-iossimulatorarm64/3.3.0-alpha01/okio-fakefilesystem-iossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-iossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-iosx64/3.3.0-alpha01/okio-fakefilesystem-iosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-iosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-iosx64/3.3.0-alpha01/okio-fakefilesystem-iosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-iosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jsLegacyApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "legacy",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-js/3.3.0-alpha01/okio-fakefilesystem-js-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-js",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jsLegacyRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "legacy",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-js/3.3.0-alpha01/okio-fakefilesystem-js-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-js",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jsIrApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-js/3.3.0-alpha01/okio-fakefilesystem-js-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-js",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jsIrRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-js/3.3.0-alpha01/okio-fakefilesystem-js-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-js",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-jvm/3.3.0-alpha01/okio-fakefilesystem-jvm-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-jvm",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-jvm/3.3.0-alpha01/okio-fakefilesystem-jvm-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-jvm",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "linuxArm32HfpApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm32_hfp",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-linuxarm32hfp/3.3.0-alpha01/okio-fakefilesystem-linuxarm32hfp-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-linuxarm32hfp",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-linuxarm64/3.3.0-alpha01/okio-fakefilesystem-linuxarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-linuxarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-linuxx64/3.3.0-alpha01/okio-fakefilesystem-linuxx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-linuxx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-macosarm64/3.3.0-alpha01/okio-fakefilesystem-macosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-macosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-macosarm64/3.3.0-alpha01/okio-fakefilesystem-macosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-macosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "macosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-macosx64/3.3.0-alpha01/okio-fakefilesystem-macosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-macosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "macosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-macosx64/3.3.0-alpha01/okio-fakefilesystem-macosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-macosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-mingwx64/3.3.0-alpha01/okio-fakefilesystem-mingwx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-mingwx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-tvosarm64/3.3.0-alpha01/okio-fakefilesystem-tvosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-tvosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-tvosarm64/3.3.0-alpha01/okio-fakefilesystem-tvosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-tvosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-tvossimulatorarm64/3.3.0-alpha01/okio-fakefilesystem-tvossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-tvossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-tvossimulatorarm64/3.3.0-alpha01/okio-fakefilesystem-tvossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-tvossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-tvosx64/3.3.0-alpha01/okio-fakefilesystem-tvosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-tvosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-tvosx64/3.3.0-alpha01/okio-fakefilesystem-tvosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-tvosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosArm32ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchosarm32/3.3.0-alpha01/okio-fakefilesystem-watchosarm32-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchosarm32",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosArm32MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchosarm32/3.3.0-alpha01/okio-fakefilesystem-watchosarm32-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchosarm32",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchosarm64/3.3.0-alpha01/okio-fakefilesystem-watchosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchosarm64/3.3.0-alpha01/okio-fakefilesystem-watchosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchossimulatorarm64/3.3.0-alpha01/okio-fakefilesystem-watchossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchossimulatorarm64/3.3.0-alpha01/okio-fakefilesystem-watchossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchosx64/3.3.0-alpha01/okio-fakefilesystem-watchosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchosx64/3.3.0-alpha01/okio-fakefilesystem-watchosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosX86ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_x86",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchosx86/3.3.0-alpha01/okio-fakefilesystem-watchosx86-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchosx86",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosX86MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_x86",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-fakefilesystem-watchosx86/3.3.0-alpha01/okio-fakefilesystem-watchosx86-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-fakefilesystem-watchosx86",
+        "version": "3.3.0-alpha01"
+      }
+    }
+  ]
+}

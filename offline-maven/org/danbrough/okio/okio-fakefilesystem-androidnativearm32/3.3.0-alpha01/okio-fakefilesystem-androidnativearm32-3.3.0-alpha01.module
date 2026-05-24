@@ -1,0 +1,63 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../okio-fakefilesystem/3.3.0-alpha01/okio-fakefilesystem-3.3.0-alpha01.module",
+    "group": "org.danbrough.okio",
+    "module": "okio-fakefilesystem",
+    "version": "3.3.0-alpha01",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidNativeArm32ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.danbrough.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.4.0d"
+          }
+        },
+        {
+          "group": "org.danbrough.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.3.0-alpha01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-common",
+          "version": {
+            "requires": "1.7.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "okio-fakefilesystem.klib",
+          "url": "okio-fakefilesystem-androidnativearm32-3.3.0-alpha01.klib",
+          "size": 39736,
+          "sha512": "a13cbf9952d1c4f6c6c7aca8bca7a84b33c5933c57c73740405c6b6b71e087a4bc016edbc9e51ba2eecd50ebaaf554e8270e24ca1d334aac62de2ead582b0343",
+          "sha256": "b1f8668dc65f4170ac8ac23b18e3e0e458f70a147b69f499ef9cdfdbc6fa3f1e",
+          "sha1": "a55e6ea76bf306ab4792776bcfd4273eb4abeb2f",
+          "md5": "2f25d9fc1f2c9ea9f6429dae02536ed3"
+        }
+      ]
+    }
+  ]
+}

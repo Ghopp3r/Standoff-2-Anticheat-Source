@@ -1,0 +1,31 @@
+# Gradle / Kotlin build output
+.gradle/
+build/
+**/build/
+.kotlin/
+kotlin-js-store/
+
+# Local environment
+local.properties
+*.log
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDA Pro database / sidecar files (analysis artifacts, never commit)
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.til.json

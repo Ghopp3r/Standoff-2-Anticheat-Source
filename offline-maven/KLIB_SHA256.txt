@@ -1,0 +1,4 @@
+35078c377dc4bcac9e873efc41645f0bb0b3ca0a599bf730056f2fc7f81d6add *offline-maven/org/danbrough/okio/okio-androidnativearm32/3.3.0-alpha01/okio-androidnativearm32-3.3.0-alpha01.klib
+c8caafdc25b9557b7c8a4bc7f699d69e277859f43c204e49b362fcce735849b2 *offline-maven/org/danbrough/okio/okio-androidnativearm64/3.3.0-alpha01/okio-androidnativearm64-3.3.0-alpha01.klib
+b1f8668dc65f4170ac8ac23b18e3e0e458f70a147b69f499ef9cdfdbc6fa3f1e *offline-maven/org/danbrough/okio/okio-fakefilesystem-androidnativearm32/3.3.0-alpha01/okio-fakefilesystem-androidnativearm32-3.3.0-alpha01.klib
+436825ab209950a547c4abcd8da6f531f0b028708177f16de5d9c48abb9eb179 *offline-maven/org/danbrough/okio/okio-fakefilesystem-androidnativearm64/3.3.0-alpha01/okio-fakefilesystem-androidnativearm64-3.3.0-alpha01.klib

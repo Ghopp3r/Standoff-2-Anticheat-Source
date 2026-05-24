@@ -1,0 +1,682 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.danbrough.okio",
+    "module": "okio",
+    "version": "3.3.0-alpha01",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-common",
+          "version": {
+            "requires": "1.7.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "okio-metadata-3.3.0-alpha01-all.jar",
+          "url": "okio-3.3.0-alpha01-all.jar",
+          "size": 50187,
+          "sha512": "077bf40ea3081bb6b1614a292a0b4fac8324af7fcf420519813c78c3f9a98e2299c852066f9b80911d375f373d3536fdb41800d7f9c3e9a10a371997c8c9891e",
+          "sha256": "e32bd5bbd93e035f25cbaa43cba66a9f2acea7a9c2329b491a6c913e274c9401",
+          "sha1": "fda17e4b4a2bef6626d19eb82566171215959faf",
+          "md5": "029f5e3b14b3272c8b6c39ac7c12affd"
+        }
+      ]
+    },
+    {
+      "name": "commonMainMetadataElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-common",
+          "version": {
+            "requires": "1.7.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "okio-3.3.0-alpha01.jar",
+          "url": "okio-3.3.0-alpha01.jar",
+          "size": 25536,
+          "sha512": "c68e09f7b5d74eac2aa2aebdec34230c905d18c686e37eefce37900d599aca8d48fc1974c3404f2b284db21c96004358dc154f981afb0358b70edece03b69cdf",
+          "sha256": "b09a6b532cacf54f973377e901893be3a5cd413e214a3e1a2b9a0d99777ee4c3",
+          "sha1": "8a5327d09871b35b5c9a78814a4adb96efdc38bd",
+          "md5": "dd08a716cbaed5994a98aed52f083e10"
+        }
+      ]
+    },
+    {
+      "name": "androidNativeArm32ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-androidnativearm32/3.3.0-alpha01/okio-androidnativearm32-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-androidnativearm32",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "androidNativeArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-androidnativearm64/3.3.0-alpha01/okio-androidnativearm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-androidnativearm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "androidNativeX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-androidnativex64/3.3.0-alpha01/okio-androidnativex64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-androidnativex64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "androidNativeX86ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_x86",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-androidnativex86/3.3.0-alpha01/okio-androidnativex86-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-androidnativex86",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-iosarm64/3.3.0-alpha01/okio-iosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-iosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-iosarm64/3.3.0-alpha01/okio-iosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-iosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-iossimulatorarm64/3.3.0-alpha01/okio-iossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-iossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-iossimulatorarm64/3.3.0-alpha01/okio-iossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-iossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-iosx64/3.3.0-alpha01/okio-iosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-iosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-iosx64/3.3.0-alpha01/okio-iosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-iosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jsLegacyApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "legacy",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../okio-js/3.3.0-alpha01/okio-js-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-js",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jsLegacyRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "legacy",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../okio-js/3.3.0-alpha01/okio-js-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-js",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jsIrApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../okio-js/3.3.0-alpha01/okio-js-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-js",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jsIrRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../okio-js/3.3.0-alpha01/okio-js-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-js",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../okio-jvm/3.3.0-alpha01/okio-jvm-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-jvm",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../okio-jvm/3.3.0-alpha01/okio-jvm-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-jvm",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "linuxArm32HfpApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm32_hfp",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-linuxarm32hfp/3.3.0-alpha01/okio-linuxarm32hfp-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-linuxarm32hfp",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-linuxarm64/3.3.0-alpha01/okio-linuxarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-linuxarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-linuxx64/3.3.0-alpha01/okio-linuxx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-linuxx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-macosarm64/3.3.0-alpha01/okio-macosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-macosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-macosarm64/3.3.0-alpha01/okio-macosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-macosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "macosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-macosx64/3.3.0-alpha01/okio-macosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-macosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "macosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-macosx64/3.3.0-alpha01/okio-macosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-macosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-mingwx64/3.3.0-alpha01/okio-mingwx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-mingwx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-tvosarm64/3.3.0-alpha01/okio-tvosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-tvosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-tvosarm64/3.3.0-alpha01/okio-tvosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-tvosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-tvossimulatorarm64/3.3.0-alpha01/okio-tvossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-tvossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-tvossimulatorarm64/3.3.0-alpha01/okio-tvossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-tvossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-tvosx64/3.3.0-alpha01/okio-tvosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-tvosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "tvosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "tvos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-tvosx64/3.3.0-alpha01/okio-tvosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-tvosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosArm32ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchosarm32/3.3.0-alpha01/okio-watchosarm32-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchosarm32",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosArm32MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm32",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchosarm32/3.3.0-alpha01/okio-watchosarm32-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchosarm32",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchosarm64/3.3.0-alpha01/okio-watchosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchosarm64/3.3.0-alpha01/okio-watchosarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchosarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchossimulatorarm64/3.3.0-alpha01/okio-watchossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchossimulatorarm64/3.3.0-alpha01/okio-watchossimulatorarm64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchossimulatorarm64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchosx64/3.3.0-alpha01/okio-watchosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchosx64/3.3.0-alpha01/okio-watchosx64-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchosx64",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosX86ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "watchos_x86",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchosx86/3.3.0-alpha01/okio-watchosx86-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchosx86",
+        "version": "3.3.0-alpha01"
+      }
+    },
+    {
+      "name": "watchosX86MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "watchos_x86",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../okio-watchosx86/3.3.0-alpha01/okio-watchosx86-3.3.0-alpha01.module",
+        "group": "org.danbrough.okio",
+        "module": "okio-watchosx86",
+        "version": "3.3.0-alpha01"
+      }
+    }
+  ]
+}
